@@ -1,0 +1,6 @@
+{
+  "name": "Sirena Ilhabela — Pousada, Playas & Experiencias",
+  "description": "Guía turística interactiva y reservas directas de Sirena Ilhabela en Água Branca, Ilhabela - SP. Descubre nuestras 9 suítes, ruta desde la balsa, 26 playas, 11 cascadas, 10 secret points y experiencias locales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

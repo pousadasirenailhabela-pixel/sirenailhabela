@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Brand Palette: Pantone 14-4812 TCX Aqua Splash + Sirena Blue + Bright Summer Yellow */
+  --color-aqua-splash: #85CDC7;
+  --color-aqua-deep: #187770;
+  --color-aqua-soft: #ECF8F6;
+  --color-sirena-navy: #154366;
+  --color-sirena-facade: #4B89B8;
+  --color-sirena-sky: #EBF4FA;
+  --color-sun-yellow: #F5C518;
+  --color-sun-warm: #E5A900;
+  --color-sun-soft: #FEF9E3;
+  --color-sand-canvas: #FAFCFC;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

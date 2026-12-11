@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://www.sirenailhabela.com/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.sirenailhabela.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.sirenailhabela.com/?lang=es" />
+    <image:image>
+      <image:loc>https://www.sirenailhabela.com/assets/sirena/pdf_photo_2.jpg</image:loc>
+      <image:title>Fachada azul da Pousada Sirena Ilhabela em Água Branca</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.sirenailhabela.com/assets/aistudio/WhatsApp_Image_2026-12-10_at_00.07.20_e2422ab2.jpeg</image:loc>
+      <image:title>Piscina ao entardecer da Pousada Sirena Ilhabela</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.sirenailhabela.com/assets/aistudio/WhatsApp_Image_2026-12-10_at_00.08.19_c1f0b4b5.jpeg</image:loc>
+      <image:title>Piscina azul turquesa e bar tropical Sirena Ilhabela</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.sirenailhabela.com/assets/sirena/pdf_photo_5.jpg</image:loc>
+      <image:title>Suíte superior climatizada com ar-condicionado e varanda vista piscina</image:title>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,17 @@
+{
+  "name": "Sirena Ilhabela — Pousada, Praias & Experiências",
+  "short_name": "Sirena Ilhabela",
+  "description": "Reservas diretas em 9 suítes privativas e guia interativo de praias, cachoeiras e passeios em Ilhabela.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFCFC",
+  "theme_color": "#154366",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/assets/sirena/pdf_photo_1.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
